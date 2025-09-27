@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #222;
+    }
+
+    
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      
+    }
+    
+
+    header .logo {
+      background-image: url('./Cyber\ Security.webp');
+      font-size: 28px;
+      font-weight: bold;
+      color: #1E4EEA;
+      margin-bottom: 10px;
+      
+      
+    }
+    
+
+    header .logo:hover{
+        color: aliceblue;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1E4EEA;
+    }
+
+
+    
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fff;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #1E4EEA;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+      color: #555;
+      
+    }
+
+    
+    .content {
+      width: 100%;
+    }
+
+    .block {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 60px 5%;
+    }
+
+    .block img {
+      width: 45%;
+      border-radius: 8px;
+    }
+
+    .block div {
+      width: 50%;
+      max-width: 500px;
+    }
+
+    .block h2 {
+      font-size: 26px;
+      margin-bottom: 15px;
+      color: #000;
+    }
+
+    
+
+    .block p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .reverse {
+      flex-direction: row-reverse;
+    }
+
+    
+    .bg-light {
+      background: #f9f2ec; 
+    }
+
+    .bg-white {
+      background: #fff;
+    }
+
+    
+    .subscribe {
+      background: #404142;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .subscribe h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .subscribe form {
+      margin-top: 10px;
+    }
+
+    .subscribe input {
+      padding: 12px;
+      width: 250px;
+      border: 4px solid lightblue;
+      border-radius: 5px;
+      outline: none;
+      
+      
+    }
+
+    .subscribe button {
+      padding: 12px 20px;
+      margin-left: 10px;
+      background:white;
+      color: #0c0c0c;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .subscribe button:hover {
+      background:darkblue;
+    }
+
+    .subscribe input:hover{
+        border-color: #1E4EEA;
+    }
+
+    
+    @media(max-width: 768px) {
+      .block {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .reverse {
+        flex-direction: column;
+      }
+
+      .block img, .block div {
+        width: 100%;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  
+  
+  <header>
+    <div class="logo"><b>compile.journey</b>
+        <h3>Where Curiosity Compiles Creativity</h3>
+    </div>
+    <nav>
+      <a href="#"><b>Home</b></a>
+      <a href="#"><b>About</b></a>
+      <a href="#"><b>Works</b></a>
+      <a href="#"><b>Contact</b></a>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <h1>KNOWLEDGE</h1>
+    <p style= "color: #1E4EEA;"><b>My Expertise domain</b></p>
+  </section>
+
+  
+  <section class="content">
+    
+    <div class="block bg-light">
+      <img src="./Data Science.jpg" alt="Data Science">
+      <div>
+        <h2>Data Science</h2>
+        <p>A data science course is designed to teach individuals the skills and knowledge required to analyze, interpret, and extract meaningful insights from data. It combines concepts from mathematics, statistics, computer science, and domain expertise to solve real-world problems.</p>
+      </div>
+    </div>
+
+    
+    <div class="block reverse bg-white">
+      <img src="./Cyber Security.webp" alt="Cyber Security">
+      <div>
+        <h2>Cyber Security</h2>
+        <p>The rise in digital cyberattacks has made cybersecurity a priority for businesses and individuals. For businesses, cybercrimes can lead to financial loss, operational disruption, data breaches, and a loss of trust, while individuals face identity theft, financial fraud, and privacy invasion.</p>
+      </div>
+    </div>
+
+    
+    <div class="block bg-light">
+      <img src="./Data Analyst.webp" alt="Data Analyst">
+      <div>
+        <h2>Data Analyst</h2>
+        <p>A data analyst collects, processes, and analyzes data to help organizations make informed decisions, and the demand for this role is rapidly growing across various industries.</p>
+      </div>
+    </div>
+
+    
+    <div class="block reverse bg-white">
+      <img src="./Prompt Engineering.webp" alt="Prompt engineering">
+      <div>
+        <h2>Prompt Engineering</h2>
+        <p>Prompt engineering is the art and science of designing and optimizing prompts to guide AI models, particularly language models (LLMs), towards generating desired responses.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="subscribe">
+    <h2 class="Sub">SUBSCRIBE</h2>
+    <form>
+      <input type="email" placeholder="Enter a valid email address" required>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+</body>
+<footer>
+
+    
+</footer>
+</html>
